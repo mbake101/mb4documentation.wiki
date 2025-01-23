@@ -11,19 +11,19 @@ The menu includes the following sections:
 * Profile
 * More
 ### Example
-The section under "More" lists more options such as Settings, Help, and Logout
+The section under "More" lists more options such as Settings, Help, and Logout.
  ## Learn 
 ### Summary
 This is the first section you will see after logging-in.
 ### Prerequisites
 * None 
 ### Steps
-* In this section, complete lessons in order
-* Click the Guidebook for tips and examples in each unit
-* Advance through the units and complete every lesson
+* In this section, complete lessons in order.
+* Click the Guidebook for tips and examples in each unit.
+* Advance through the units and complete every lesson.
 
 ### Result
-You will have finished the course
+You will have finished the course.
 ### Example
 __ 
 
