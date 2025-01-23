@@ -4,6 +4,5 @@ The "Practice" tab has additional ways to learn and apply the skills introduced 
 ### Prerequisites
 Super Duolingo or Duolingo Max subscription required to access features
 ### Result
-_In this section provide information on the expected result, once the user performs the steps of the task._
+Here, you can focus more on listening, speaking, reading, and correcting mistakes.
 ### Example
-_In this section example on performing the steps to achieve the expected result._
