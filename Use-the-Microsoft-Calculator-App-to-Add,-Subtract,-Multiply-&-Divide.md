@@ -20,3 +20,5 @@
 3. for a $2 sandwich, enter 2.00 by selecting 2, then the dot sign (.), followed by 00
 4. press the = sign 
 
+#### Result displays in the top open space of the calculator
+
