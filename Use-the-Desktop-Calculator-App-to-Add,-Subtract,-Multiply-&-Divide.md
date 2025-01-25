@@ -8,7 +8,7 @@
 2. press the + sign
 3. select the second number
 4. press the = sign
-### To Subtract (For example: 2-1)
+### To Subtract (For example: 2-1)  ![Screenshot (209)](https://github.com/user-attachments/assets/f08d6738-615a-48c0-b2de-22f058f0bac8)
 1. select the first number
 2. press the - sign
 3. select the second number
