@@ -1,5 +1,4 @@
-# Calculator App to Add, Subtract, Multiply & Divide
-## This page shows you how to use the Microsoft Calculator 
+## This page shows you how to use the desktop calculator 
 ### How to add, subtract, multiply & divide numbers including prices
 * add two numbers
 * subtract two numbers
