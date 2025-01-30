@@ -8,7 +8,7 @@ Duolingo is a service to learn how to speak another language. This guide shows y
 >
 [Leaderboard](https://github.com/mbake101/mb4documentation/wiki/Duolingo#leaderboard)
 >
-[My Profile](https://github.com/mbake101/mb4documentation/wiki/Duolingo/_edit#my-profile)
+[My Profile](https://github.com/mbake101/mb4documentation/wiki/Duolingo#my-profile)
 >
 [Chest Icon](https://github.com/mbake101/mb4documentation/wiki/Duolingo/_edit#chest-icon)
 >
