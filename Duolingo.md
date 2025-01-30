@@ -6,7 +6,7 @@ Duolingo is a service to learn how to speak another language. This guide shows y
 > 
 [The Practice Section ](https://github.com/mbake101/mb4documentation/wiki/Duolingo#the-practice-section)
 >
-[Leaderboard](https://github.com/mbake101/mb4documentation/wiki/Duolingo/_edit#leaderboard)
+[Leaderboard](https://github.com/mbake101/mb4documentation/wiki/Duolingo#leaderboard)
 >
 [My Profile](https://github.com/mbake101/mb4documentation/wiki/Duolingo/_edit#my-profile)
 >
