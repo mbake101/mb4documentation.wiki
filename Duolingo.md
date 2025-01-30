@@ -10,7 +10,7 @@ Duolingo is a service to learn how to speak another language. This guide shows y
 >
 [My Profile](https://github.com/mbake101/mb4documentation/wiki/Duolingo#my-profile)
 >
-[Chest Icon](https://github.com/mbake101/mb4documentation/wiki/Duolingo/_edit#chest-icon)
+[Chest Icon](https://github.com/mbake101/mb4documentation/wiki/Duolingo#chest-icon)
 >
 [The Feed Section](https://github.com/mbake101/mb4documentation/wiki/Duolingo/_edit#the-feed-section)
 
