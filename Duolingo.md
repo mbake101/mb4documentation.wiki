@@ -96,3 +96,5 @@ Also, the Duolingo team posts links to helpful articles on tips for learning a l
 
 * **Tap the link to open the article on your phone’s browser app.**
 * **Tap on “Celebrate” to congratulate them or press and hold the “Celebrate” to open the list of options to congratulate.**
+>
+[Click here or tap to return to the top of the page.](https://github.com/mbake101/mb4documentation/wiki/Duolingo/_edit#how-to-use-duolingo-on-your-mobile-device)
