@@ -12,7 +12,7 @@ Duolingo is a service to learn how to speak another language. This guide shows y
 >
 [Chest Icon](https://github.com/mbake101/mb4documentation/wiki/Duolingo#chest-icon)
 >
-[The Feed Section](https://github.com/mbake101/mb4documentation/wiki/Duolingo/_edit#the-feed-section)
+[The Feed Section](https://github.com/mbake101/mb4documentation/wiki/Duolingo#the-feed-section)
 
 ## Detail Overview
 The information and instructions that follow is for using the Duolingo app on an Android phone and shows the latest version of the app. Just some of the questions this guide answers include: 
