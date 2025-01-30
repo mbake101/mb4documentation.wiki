@@ -2,7 +2,7 @@
 Duolingo is a service to learn how to speak another language. This guide shows you the features of Duolingo and how to use it.
 
 ## Topics
-[The Main Screen](https://github.com/mbake101/mb4documentation/wiki/Guides%2C-How%E2%80%90Tos%2C-and-Walkthroughs/_edit#the-main-screen)
+[The Main Screen](https://github.com/mbake101/mb4documentation/wiki/Duolingo#the-main-screen)
 > 
 [The Practice Section](https://github.com/mbake101/mb4documentation/wiki/Guides%2C-How%E2%80%90Tos%2C-and-Walkthroughs/_edit#the-practice-section)
 >
