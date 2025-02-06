@@ -1,4 +1,4 @@
-# How To Use Duolingo On Your Mobile Device
+# How To Use Duolingo On Your Mobile Device (For Android)
 Duolingo is a service to learn how to speak another language. This guide shows you the features of Duolingo and how to use it.
 
 ## Topics
@@ -96,5 +96,7 @@ Also, the Duolingo team posts links to helpful articles on tips for learning a l
 
 * **Tap the link to open the article on your phone’s browser app.**
 * **Tap on “Celebrate” to congratulate them or press and hold the “Celebrate” to open the list of options to congratulate.**
+
+### For a video walk-through explaining how to use Duolingo on  your mobile device, click or tap here. 
 >
 [Click or tap here to return to the top of the page.](https://github.com/mbake101/mb4documentation/wiki/Duolingo#how-to-use-duolingo-on-your-mobile-device)
